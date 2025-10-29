@@ -1,0 +1,16 @@
+@import "tailwindcss";
+.input {
+  @apply w-full border border-gray-300 rounded-xl p-3 mb-2 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+/* Дар файли CSS-и глобалӣ */
+.backdrop-blur-lg {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Барои браузерҳои кӯҳна */
+@supports not (backdrop-filter: blur(16px)) {
+  .backdrop-blur-lg {
+    background-color: rgba(255, 255, 255, 0.95);
+  }
+}
